@@ -1,0 +1,6 @@
+{
+  "name": "PackPair",
+  "description": "Select Minecraft Resource and Behavior pack folders from phone storage, arrange matching addon subfolders into pairs, compress to ZIP, and rename to .mcpack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
